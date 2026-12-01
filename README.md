@@ -1,7 +1,7 @@
 <h1 align="center">Welcome To My GitHub Space 👋</h1>
 <h2 align="center">Hi, I'm Shyrine Ourari</h2>
 
-<h3 align="center">Data Science & AI Engineering Student | Generative AI Enthusiast</h3>
+<h3 align="center">Data Science & AI Engineering junior | Generative AI Enthusiast</h3>
 
 
 
